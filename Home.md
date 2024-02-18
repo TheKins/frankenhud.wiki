@@ -4,7 +4,7 @@
 
 This wiki is currently pretty barebones and will be expanded as time goes on.
 
-### Alternative download links
+## Alternative download links
 
 * [TF2Huds.dev](https://tf2huds.dev/hud/frankenhud)
 * [Comfig Huds](https://comfig.app/huds/page/franken-hud/)
