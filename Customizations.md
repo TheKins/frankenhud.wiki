@@ -1,16 +1,16 @@
 All currently available customizations and instructions on how to apply them.
 
-* Alternate TargetID Health Style 
-* Alternate taskbar TF2 icon
-* Classic Death Notices / Killfeed
-* No gib-pointout bubbles on freezecam
-* No item box on freezecam
-* Old Killstreak Counter
-* Old Scoreboard
-* Speedometer
-* Transparent Viewmodels
-* TF2-Styled Menus
-* TF2-Styled Fonts
+* [Alternate TargetID Health Style](https://github.com/TheKins/frankenhud/wiki/Customizations#alternate-targetid-health-style)
+* [Alternate taskbar TF2 icon](https://github.com/TheKins/frankenhud/wiki/Customizations#alternate-taskbar-tf2-icon)
+* [Classic Death Notices / Killfeed](https://github.com/TheKins/frankenhud/wiki/Customizations#classic-death-notices--killfeed)
+* [No gib-pointout bubbles on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations#no-gib-pointout-bubbles-on-freezecam)
+* [No item box on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations#no-item-box-on-freezecam)
+* [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations#old-killstreak-counter)
+* [Old Scoreboard](https://github.com/TheKins/frankenhud/wiki/Customizations#old-scoreboard)
+* [Speedometer](https://github.com/TheKins/frankenhud/wiki/Customizations#speedometer)
+* [Transparent Viewmodels](https://github.com/TheKins/frankenhud/wiki/Customizations#transparent-viewmodels)
+* [TF2-Styled Menus](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-menus)
+* [TF2-Styled Fonts](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-fonts)
 
 ## Alternate TargetID Health Style
 
