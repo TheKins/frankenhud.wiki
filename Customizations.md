@@ -28,7 +28,7 @@ Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste th
 
 ## Classic Death Notices / Killfeed
 
-Changed the killfeed to its default state.
+Changes the killfeed to its default state.
 
 Installation: Navigate to #extras\classic death notices and copy-paste the file into frankenhud-master\scripts.
 
