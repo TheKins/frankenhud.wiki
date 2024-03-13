@@ -4,6 +4,10 @@
 
 This wiki is currently pretty barebones and will be expanded as time goes on.
 
+## Customizations
+
+To see all customizations and instructions on how to enable them, [click here.](https://github.com/TheKins/frankenhud/wiki/Customizations)
+
 ## Alternative download links
 
 * [TF2Huds.dev](https://tf2huds.dev/hud/frankenhud)
