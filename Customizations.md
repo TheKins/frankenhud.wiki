@@ -22,13 +22,15 @@ Installation: Navigate to #extras\alternate targetid and copy-paste all files in
 
 ## Alternate taskbar TF2 icon
 
-Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste the file into frankenhud-master\resource\ui.
+Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste the file into frankenhud-master\resource.
 
 ![Screenshot 2024-03-13 193701](https://github.com/TheKins/frankenhud/assets/50501742/4b88b350-ae10-4a5c-b74d-ab0f32e3f004)
 
 ## Classic Death Notices / Killfeed
 
 Changes the killfeed to its default state.
+
+The hudlayout file that does this doesn't get updated regularly so it might cause some problems sometimes. If you're using this, you'll have to add any changes that were done to the regular hudlayout yourself.
 
 Installation: Navigate to #extras\classic death notices and copy-paste the file into frankenhud-master\scripts.
 
