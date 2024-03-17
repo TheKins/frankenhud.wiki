@@ -7,6 +7,7 @@ All currently available customizations and instructions on how to apply them.
 * [No item box on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations#no-item-box-on-freezecam)
 * [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations#old-killstreak-counter)
 * [Old Scoreboard](https://github.com/TheKins/frankenhud/wiki/Customizations#old-scoreboard)
+* [Old Main Menu](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-main-menu)
 * [Speedometer](https://github.com/TheKins/frankenhud/wiki/Customizations#speedometer)
 * [Transparent Viewmodels](https://github.com/TheKins/frankenhud/wiki/Customizations#transparent-viewmodels)
 * [TF2-Styled Menus](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-menus)
@@ -63,6 +64,17 @@ Warning: The scoreboard might have some visual issues in matchmaking modes, espe
 ![305752067-d4e2c79b-7773-4d5e-b155-09be07370ec9](https://github.com/TheKins/frankenhud/assets/50501742/0b6a606d-7db1-4761-8334-a84bc25e4b3a)
 
 Installation: Navigate to #extras\old-scoreboard and copy-paste the file into frankenhud-master\resource\ui.
+
+## Old Main Menu
+
+Changes the main menu to the pre-rework one.
+
+![20240317185514_1](https://github.com/TheKins/frankenhud/assets/50501742/e06b717a-03b3-4398-9265-dbae80843ac0)
+
+Installation:
+
+1. Navigate to #extras\old-main-menu and copy-paste all files into frankenhud-master\resource\ui.
+2. Delete the following files: matchmakingdashboard.res and matchmakingdashboardsidepanel.res.
 
 ## Speedometer
 
