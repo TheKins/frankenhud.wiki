@@ -8,6 +8,7 @@ All currently available customizations and instructions on how to apply them.
 * [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations#old-killstreak-counter)
 * [Old Scoreboard](https://github.com/TheKins/frankenhud/wiki/Customizations#old-scoreboard)
 * [Old Main Menu](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-main-menu)
+* [Custom Crosshairs](https://github.com/TheKins/frankenhud/wiki/Customizations/#custom-crosshairs)
 * [Speedometer](https://github.com/TheKins/frankenhud/wiki/Customizations#speedometer)
 * [Transparent Viewmodels](https://github.com/TheKins/frankenhud/wiki/Customizations#transparent-viewmodels)
 * [TF2-Styled Menus](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-menus)
@@ -75,6 +76,17 @@ Installation:
 
 1. Navigate to #extras\old-main-menu and copy-paste all files into frankenhud-master\resource\ui.
 2. Delete the following files: **matchmakingdashboard.res, matchmakingdashboardsidepanel.res and statsummary_embedded.res**.
+
+## Custom Crosshairs
+
+Enabling:
+
+1. Navigate to #extras\crosshairs and open crosshair.res
+2. Set "visible" value to 1.
+3. To change the crosshair type, choose a crosshair from the screenshot below and change the value for "labelText" to whatever letter or number is attached to the crosshair. For example, with `"labelText" "g"` you will get the TF2 logo crosshair.
+4. To enable or change the hitmarker as well as its color, open crosshair_animation.txt (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). The first "Animate" line contains the actual color of the hitmarker. The second line is the color it's supposed to go back to, which by default matches the color of the crosshair. If you change the color of the crosshair in crosshair.res, make sure you change this as well to match.
+
+![TF2Crosshairs](https://github.com/TheKins/frankenhud/assets/50501742/ecf533f7-98a3-4c24-aa56-36a657a94529)
 
 ## Speedometer
 
