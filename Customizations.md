@@ -1,18 +1,45 @@
 All currently available customizations and instructions on how to apply them.
 
-* [Alternate TargetID Health Style](https://github.com/TheKins/frankenhud/wiki/Customizations#alternate-targetid-health-style)
-* [Alternate taskbar TF2 icon](https://github.com/TheKins/frankenhud/wiki/Customizations#alternate-taskbar-tf2-icon)
-* [Classic Death Notices / Killfeed](https://github.com/TheKins/frankenhud/wiki/Customizations#classic-death-notices--killfeed)
-* [No gib-pointout bubbles on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations#no-gib-pointout-bubbles-on-freezecam)
-* [No item box on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations#no-item-box-on-freezecam)
-* [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations#old-killstreak-counter)
-* [Old Scoreboard](https://github.com/TheKins/frankenhud/wiki/Customizations#old-scoreboard)
-* [Old Main Menu](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-main-menu)
 * [Custom Crosshairs](https://github.com/TheKins/frankenhud/wiki/Customizations/#custom-crosshairs)
-* [Speedometer](https://github.com/TheKins/frankenhud/wiki/Customizations#speedometer)
-* [Transparent Viewmodels](https://github.com/TheKins/frankenhud/wiki/Customizations#transparent-viewmodels)
-* [TF2-Styled Menus](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-menus)
-* [TF2-Styled Fonts](https://github.com/TheKins/frankenhud/wiki/Customizations#tf2-styled-fonts)
+* [Transparent Viewmodels](https://github.com/TheKins/frankenhud/wiki/Customizations/#transparent-viewmodels)
+* [Speedometer](https://github.com/TheKins/frankenhud/wiki/Customizations/#speedometer)
+* [Alternate TargetID Health Style](https://github.com/TheKins/frankenhud/wiki/Customizations/#alternate-targetid-health-style)
+* [Alternate taskbar TF2 icon](https://github.com/TheKins/frankenhud/wiki/Customizations/#alternate-taskbar-tf2-icon)
+* [Default Killfeed](https://github.com/TheKins/frankenhud/wiki/Customizations/#default-killfeed)
+* [No gib-pointout bubbles on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations/#no-gib-pointout-bubbles-on-freezecam)
+* [No item box on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations/#no-item-box-on-freezecam)
+* [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-killstreak-counter)
+* [Old Scoreboard](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-scoreboard)
+* [Old Main Menu](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-main-menu)
+* [TF2-Styled Menus](https://github.com/TheKins/frankenhud/wiki/Customizations/#tf2-styled-menus)
+* [TF2-Styled Fonts](https://github.com/TheKins/frankenhud/wiki/Customizations/#tf2-styled-fonts)
+
+## Custom Crosshairs
+
+Enabling:
+
+1. Navigate to #extras\crosshairs and open crosshair.res
+2. Set "visible" value to 1.
+3. To change the crosshair type, choose a crosshair from the screenshot below and change the value for "labelText" to whatever letter or number is attached to the crosshair. For example, with `"labelText" "g"` you will get the TF2 logo crosshair.
+4. To enable or change the hitmarker as well as its color, open **crosshair_animation.txt** (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). The first "Animate" line contains the actual color of the hitmarker. The second line is the color it's supposed to go back to, which by default matches the color of the crosshair. If you change the color of the crosshair in crosshair.res, make sure you change this as well to match.
+
+![TF2Crosshairs](https://github.com/TheKins/frankenhud/assets/50501742/ecf533f7-98a3-4c24-aa56-36a657a94529)
+
+## Transparent Viewmodels
+
+Enabling: Navigate to #extras\transparent-viewmodels, open transparent_viewmodels.res **and uncomment (remove the // before the #base line).** End result should look like this:
+
+![Screenshot 2024-03-13 200721](https://github.com/TheKins/frankenhud/assets/50501742/5a100066-2e70-4800-99e1-3b2e13d334b7)
+
+![607d1c1e034af](https://github.com/TheKins/frankenhud/assets/50501742/270ab2f6-4bf8-4b4e-b5ce-65173c604bf9)
+
+## Speedometer
+
+Enabling: Navigate to #extras\speedometer, open speedometer.res **and uncomment (remove the // before the #base line).** End result should look like this:
+
+![Screenshot 2024-03-13 200258](https://github.com/TheKins/frankenhud/assets/50501742/eedcd3a4-52dd-443f-ac25-ee86bbe143b8)
+
+![305258881-cd0a0b3c-838e-4b7a-9b6d-8a9708a3dbab](https://github.com/TheKins/frankenhud/assets/50501742/1496fea9-59e4-4a43-aad6-480c3df05023)
 
 ## Alternate TargetID Health Style
 
@@ -28,7 +55,7 @@ Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste th
 
 ![Screenshot 2024-03-13 193701](https://github.com/TheKins/frankenhud/assets/50501742/4b88b350-ae10-4a5c-b74d-ab0f32e3f004)
 
-## Classic Death Notices / Killfeed
+## Default Killfeed
 
 Changes the killfeed to its default state.
 
@@ -76,33 +103,6 @@ Installation:
 
 1. Navigate to #extras\old-main-menu and copy-paste all files into frankenhud-master\resource\ui.
 2. Delete the following files: **matchmakingdashboard.res, matchmakingdashboardsidepanel.res and statsummary_embedded.res**.
-
-## Custom Crosshairs
-
-Enabling:
-
-1. Navigate to #extras\crosshairs and open crosshair.res
-2. Set "visible" value to 1.
-3. To change the crosshair type, choose a crosshair from the screenshot below and change the value for "labelText" to whatever letter or number is attached to the crosshair. For example, with `"labelText" "g"` you will get the TF2 logo crosshair.
-4. To enable or change the hitmarker as well as its color, open crosshair_animation.txt (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). The first "Animate" line contains the actual color of the hitmarker. The second line is the color it's supposed to go back to, which by default matches the color of the crosshair. If you change the color of the crosshair in crosshair.res, make sure you change this as well to match.
-
-![TF2Crosshairs](https://github.com/TheKins/frankenhud/assets/50501742/ecf533f7-98a3-4c24-aa56-36a657a94529)
-
-## Speedometer
-
-Enabling: Navigate to #extras\speedometer, open speedometer.res **and uncomment (remove the // before the #base line).** End result should look like this:
-
-![Screenshot 2024-03-13 200258](https://github.com/TheKins/frankenhud/assets/50501742/eedcd3a4-52dd-443f-ac25-ee86bbe143b8)
-
-![305258881-cd0a0b3c-838e-4b7a-9b6d-8a9708a3dbab](https://github.com/TheKins/frankenhud/assets/50501742/1496fea9-59e4-4a43-aad6-480c3df05023)
-
-## Transparent Viewmodels
-
-Enabling: Navigate to #extras\transparent-viewmodels, open transparent_viewmodels.res **and uncomment (remove the // before the #base line).** End result should look like this:
-
-![Screenshot 2024-03-13 200721](https://github.com/TheKins/frankenhud/assets/50501742/5a100066-2e70-4800-99e1-3b2e13d334b7)
-
-![607d1c1e034af](https://github.com/TheKins/frankenhud/assets/50501742/270ab2f6-4bf8-4b4e-b5ce-65173c604bf9)
 
 ## TF2-Styled Menus
 
