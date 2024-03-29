@@ -39,7 +39,7 @@ Enabling: Navigate to #extras\speedometer, open speedometer.res **and uncomment 
 
 ![Screenshot 2024-03-13 200258](https://github.com/TheKins/frankenhud/assets/50501742/eedcd3a4-52dd-443f-ac25-ee86bbe143b8)
 
-![305258881-cd0a0b3c-838e-4b7a-9b6d-8a9708a3dbab](https://github.com/TheKins/frankenhud/assets/50501742/1496fea9-59e4-4a43-aad6-480c3df05023)
+![Screenshot 2024-03-29 145852](https://github.com/TheKins/frankenhud/assets/50501742/5b36f33b-46c5-4ee8-89f6-5ed003419e14)
 
 ## Alternate TargetID Health Style
 
