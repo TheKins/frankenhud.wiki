@@ -18,7 +18,7 @@ All currently available customizations and instructions on how to apply them.
 
 Enabling:
 
-1. Navigate to #extras\crosshairs and open crosshair.res
+1. Navigate to **#extras\crosshairs** and open crosshair.res
 2. Set "visible" value to 1.
 3. To change the crosshair type, choose a crosshair from the screenshot below and change the value for "labelText" to whatever letter or number is attached to the crosshair. For example, with `"labelText" "g"` you will get the TF2 logo crosshair.
 4. To enable or change the hitmarker as well as its color, open **crosshair_animation.txt** (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). The first "Animate" line contains the actual color of the hitmarker. The second line is the color it's supposed to go back to, which by default matches the color of the crosshair. If you change the color of the crosshair in crosshair.res, make sure you change this as well to match.
@@ -27,7 +27,7 @@ Enabling:
 
 ## Transparent Viewmodels
 
-Enabling: Navigate to #extras\transparent-viewmodels, open transparent_viewmodels.res **and uncomment (remove the // before the #base line).** End result should look like this:
+Enabling: Navigate to **#extras\transparent-viewmodels**, open transparent_viewmodels.res **and uncomment (remove the // before the #base line).** End result should look like this:
 
 ![Screenshot 2024-03-13 200721](https://github.com/TheKins/frankenhud/assets/50501742/5a100066-2e70-4800-99e1-3b2e13d334b7)
 
@@ -35,7 +35,7 @@ Enabling: Navigate to #extras\transparent-viewmodels, open transparent_viewmodel
 
 ## Speedometer
 
-Enabling: Navigate to #extras\speedometer, open speedometer.res **and uncomment (remove the // before the #base line).** End result should look like this:
+Enabling: Navigate to **#extras\speedometer**, open speedometer.res **and uncomment (remove the // before the #base line).** End result should look like this:
 
 ![Screenshot 2024-03-13 200258](https://github.com/TheKins/frankenhud/assets/50501742/eedcd3a4-52dd-443f-ac25-ee86bbe143b8)
 
@@ -45,13 +45,13 @@ Enabling: Navigate to #extras\speedometer, open speedometer.res **and uncomment 
 
 Alternative look of the health value in some panels like targetID, tournament spectator HUD and some others.
 
-Installation: Navigate to #extras\alternate targetid and copy-paste all files into frankenhud-master\resource\ui.
+Installation: Navigate to **#extras\alternate targetid** and copy-paste all files into frankenhud-master\resource\ui.
 
 ![20240313191237_1](https://github.com/TheKins/frankenhud/assets/50501742/1addbb8b-8b9c-4ab9-a404-e3dbbbcb4f13)
 
 ## Alternate taskbar TF2 icon
 
-Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste the file into frankenhud-master\resource.
+Installation: Navigate to **#extras\alternate win7 taskbar icon** and copy-paste the file into frankenhud-master\resource.
 
 ![Screenshot 2024-03-13 193701](https://github.com/TheKins/frankenhud/assets/50501742/4b88b350-ae10-4a5c-b74d-ab0f32e3f004)
 
@@ -59,21 +59,49 @@ Installation: Navigate to #extras\alternate win7 taskbar icon\ and copy-paste th
 
 Changes the killfeed to its default state.
 
-The hudlayout file that does this doesn't get updated regularly so it might cause some problems sometimes. If you're using this, you'll have to add any changes that were done to the regular hudlayout yourself.
+Enabling: Navigate to **scripts\hudlayout.res**, find **HudDeathNotice** (best to use CTRL+F) and copy-paste this in its place:
 
-Installation: Navigate to #extras\classic death notices and copy-paste the file into frankenhud-master\scripts.
+```
+	HudDeathNotice
+	{
+		"fieldName" "HudDeathNotice"
+		"visible" "1"
+		"enabled" "1"
+		"xpos"	 "r640"
+		"ypos"	 "20"
+		"wide"	 "628"
+		"tall"	 "468"
+
+		"MaxDeathNotices" "4"
+		"IconScale"		"0.35"
+		"LineHeight"	  "16"
+		"LineSpacing"	  "4"
+		"CornerRadius"	  "3"
+		"RightJustify"	  "1"	// If 1, draw notices from the right
+
+		"TextFont"		"Default"
+
+		"TeamBlue"		"HUDBlueTeamSolid"
+		"TeamRed"		"HUDRedTeamSolid"
+		"IconColor"		"HudWhite"
+		"LocalPlayerColor"	"HUDBlack"
+
+		"BaseBackgroundColor"	"46 43 42 200"
+		"LocalBackgroundColor"	"255 255 255 200"
+	}
+```
 
 ## No gib-pointout bubbles on freezecam
 
 Removes panels that show up on freeze cam sometimes that point at your gibs.
 
-Installation: Navigate to #extras\no gib-pointout bubbles on freezecam and copy-paste the file into frankenhud-master\resource\ui.
+Installation: Navigate to **#extras\no gib-pointout bubbles on freezecam** and copy-paste the file into frankenhud-master\resource\ui.
 
 ## No item box on freezecam
 
 Removes the item panel from freeze cam.
 
-Installation: Navigate to #extras\no item box on freezecam on freezecam and copy-paste the file into frankenhud-master\resource\ui.
+Installation: Navigate to **#extras\no item box on freezecam** and copy-paste the file into frankenhud-master\resource\ui.
 
 ## Old Killstreak Counter
 
@@ -81,7 +109,7 @@ Changes the killstreak counter to an older one.
 
 ![305752085-4035e4b2-7d53-49e5-acb7-9b50ccd77212](https://github.com/TheKins/frankenhud/assets/50501742/0f44fa18-266c-4da8-a6e2-9eccb81e297b)
 
-Installation: Navigate to #extras\old-killstreak and copy-paste the file into frankenhud-master\resource\ui.
+Installation: Navigate to **#extras\old-killstreak** and copy-paste the file into frankenhud-master\resource\ui.
 
 ## Old Scoreboard
 
@@ -91,7 +119,7 @@ Warning: The scoreboard might have some visual issues in matchmaking modes, espe
 
 ![305752067-d4e2c79b-7773-4d5e-b155-09be07370ec9](https://github.com/TheKins/frankenhud/assets/50501742/0b6a606d-7db1-4761-8334-a84bc25e4b3a)
 
-Installation: Navigate to #extras\old-scoreboard and copy-paste the file into frankenhud-master\resource\ui.
+Installation: Navigate to **#extras\old-scoreboard** and copy-paste the file into frankenhud-master\resource\ui.
 
 ## Old Main Menu
 
@@ -101,7 +129,7 @@ Changes the main menu to the pre-rework one.
 
 Installation:
 
-1. Navigate to #extras\old-main-menu and copy-paste all files into frankenhud-master\resource\ui.
+1. Navigate to **#extras\old-main-menu** and copy-paste all files into frankenhud-master\resource\ui.
 2. Delete the following files: **matchmakingdashboard.res, matchmakingdashboardsidepanel.res and statsummary_embedded.res**.
 
 ## TF2-Styled Menus
@@ -110,7 +138,7 @@ This makes all VGUI panels/menus (such as options menu, server browser etc.) fit
 
 Warning: This hasn't been tested on the latest updates and might not work properly. Let us know if there are issues.
 
-Installation: Navigate to #extras\tf2-style menus and copy-paste all files into frankenhud-master\resource.
+Installation: Navigate to **#extras\tf2-style menus** and copy-paste all files into frankenhud-master\resource.
 
 ![584cbdc6afa4d](https://github.com/TheKins/frankenhud/assets/50501742/c65491e1-6ec4-4e41-b4cd-7532f818a946)
 
@@ -118,9 +146,9 @@ Installation: Navigate to #extras\tf2-style menus and copy-paste all files into 
 
 Changes the font for all VGUI panels/menus to a TF2 one. Also affects the chat font.
 
-Warning: This hasn't been tested on the latest updates and might not work properly. Let us know if there are issues.
+Warning: This customization will definitely cause issues with the HUD due to clientscheme updates. Use at your own risk.
 
-Installation: Navigate to #extras\tf2-style menus and copy-paste all files into frankenhud-master\resource.
+Installation: Navigate to **#extras\tf2-style fonts** and copy-paste all files into frankenhud-master\resource.
 
 ![584cbdca3db36](https://github.com/TheKins/frankenhud/assets/50501742/e7ae9199-0c0e-428e-8374-b3337c9c6733)
 
