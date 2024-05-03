@@ -21,7 +21,8 @@ Enabling:
 1. Navigate to **#extras\crosshairs** and open crosshair.res
 2. Set "visible" value to 1.
 3. To change the crosshair type, choose a crosshair from the screenshot below and change the value for "labelText" to whatever letter or number is attached to the crosshair. For example, with `"labelText" "g"` you will get the TF2 logo crosshair.
-4. To enable or change the hitmarker as well as its color, open **crosshair_animation.txt** (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). The first "Animate" line contains the actual color of the hitmarker. The second line is the color it's supposed to go back to, which by default matches the color of the crosshair. If you change the color of the crosshair in crosshair.res, make sure you change this as well to match.
+4. To enable the hitmarker, open **crosshair_animation.txt** (it's in the same folder) and uncomment the "Animate "CustomCrosshair"" lines (remove the // before them). 
+5. To change the colors of the crosshair or the hitmarker, navigate to **resource* and open clientscheme.res. Their colors are defined near the top of the file.
 
 ![TF2Crosshairs](https://github.com/TheKins/frankenhud/assets/50501742/ecf533f7-98a3-4c24-aa56-36a657a94529)
 
