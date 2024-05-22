@@ -6,6 +6,7 @@ All currently available customizations and instructions on how to apply them.
 * [Alternate TargetID Health Style](https://github.com/TheKins/frankenhud/wiki/Customizations/#alternate-targetid-health-style)
 * [Alternate taskbar TF2 icon](https://github.com/TheKins/frankenhud/wiki/Customizations/#alternate-taskbar-tf2-icon)
 * [Default Killfeed](https://github.com/TheKins/frankenhud/wiki/Customizations/#default-killfeed)
+* [Default Match HUD](https://github.com/TheKins/frankenhud/wiki/Customizations/#default-match-hud)
 * [No gib-pointout bubbles on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations/#no-gib-pointout-bubbles-on-freezecam)
 * [No item box on freezecam](https://github.com/TheKins/frankenhud/wiki/Customizations/#no-item-box-on-freezecam)
 * [Old Killstreak Counter](https://github.com/TheKins/frankenhud/wiki/Customizations/#old-killstreak-counter)
@@ -91,6 +92,18 @@ Enabling: Navigate to **scripts\hudlayout.res**, find **HudDeathNotice** (best t
 		"LocalBackgroundColor"	"255 255 255 200"
 	}
 ```
+
+## Default Match HUD
+
+Reverts the match HUD to its default state.
+
+Installation: Navigate to **#extras\default-match-hud** and copy-paste the **hudlayout.res** file into the **scripts** folder.
+Additionally, you will need to delete the following files:
+
+* hudmatchstatus.res
+* hudobjectivekothtimepanel.res
+* hudobjectivestatus.res
+* hudobjectivetimepanel.res
 
 ## No gib-pointout bubbles on freezecam
 
