@@ -143,8 +143,7 @@ Changes the main menu to the pre-rework one.
 
 Installation:
 
-1. Navigate to **#extras\old-main-menu** and copy-paste all files into frankenhud-master\resource\ui.
-2. Delete the following files: **matchmakingdashboard.res, matchmakingdashboardsidepanel.res and statsummary_embedded.res**.
+Navigate to **#extras\old-main-menu** and copy-paste all files into frankenhud-master\resource\ui.
 
 ## TF2-Styled Menus
 
